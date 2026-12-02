@@ -1,5 +1,6 @@
 ignoreScripts: true
-minimumReleaseAge: 5760
+minimumReleaseAge: 7200
+minimumReleaseAgeStrict: true
 trustPolicy: no-downgrade
 catalogMode: prefer
 strictDepBuilds: true
@@ -9,12 +10,12 @@ catalogs:
   dev:
     publint: 0.3.25
     tsdown: 0.23.7
-    typescript: 6.0.3
-    valibot: 1.4.1
+    typescript: 7.0.2
+    valibot: 1.5.0
     yaml: 2.9.1
-    oxfmt: 0.52.0
-    oxlint: 1.67.0
-    oxlint-tsgolint: 7.0.2008
+    oxfmt: 0.80.0
+    oxlint: 1.95.0
+    oxlint-tsgolint: 7.0.2009
 
   types:
-    "@types/node": 26.6.7
+    "@types/node": 26.6.11
