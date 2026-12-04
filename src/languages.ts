@@ -1259,6 +1259,19 @@ export const CLIPS = {
 } as const;
 
 /**
+ * GitHub's language definition for CLLE.
+ */
+export const CLLE = {
+  type: "programming",
+  color: "#00C0C0",
+  aliases: ["control language", "ile cl"],
+  tm_scope: "source.cl",
+  ace_mode: "text",
+  language_id: 128466777,
+  extensions: [".clle", ".clp"],
+} as const;
+
+/**
  * GitHub's language definition for CMake.
  */
 export const CMake = {
@@ -2249,6 +2262,18 @@ export const Daslang = {
 } as const;
 
 /**
+ * GitHub's language definition for DataFlex.
+ */
+export const DataFlex = {
+  type: "programming",
+  color: "#ff5f1f",
+  tm_scope: "source.dataflex",
+  ace_mode: "text",
+  language_id: 677000987,
+  extensions: [".pkg"],
+} as const;
+
+/**
  * GitHub's language definition for DataWeave.
  */
 export const DataWeave = {
@@ -2284,6 +2309,19 @@ export const DenizenScript = {
   codemirror_mime_type: "text/x-yaml",
   language_id: 435000929,
   extensions: [".dsc"],
+} as const;
+
+/**
+ * GitHub's language definition for Device Modeling Language.
+ */
+export const DeviceModelingLanguage = {
+  type: "programming",
+  color: "#0068B5",
+  aliases: ["DML"],
+  tm_scope: "source.dml",
+  ace_mode: "text",
+  language_id: 806438883,
+  extensions: [".dml"],
 } as const;
 
 /**
@@ -3029,6 +3067,7 @@ export const Fortran = {
 export const FortranFreeForm = {
   type: "programming",
   color: "#4d41b1",
+  aliases: ["f90"],
   tm_scope: "source.fortran.modern",
   ace_mode: "fortran",
   codemirror_mode: "fortran",
@@ -3888,6 +3927,18 @@ export const HIP = {
   codemirror_mime_type: "text/x-c++src",
   language_id: 674379998,
   extensions: [".hip"],
+} as const;
+
+/**
+ * GitHub's language definition for HLASM.
+ */
+export const HLASM = {
+  type: "programming",
+  color: "#2ba84a",
+  tm_scope: "source.hlasm",
+  ace_mode: "text",
+  language_id: 266785623,
+  extensions: [".asm"],
 } as const;
 
 /**
@@ -5788,6 +5839,17 @@ export const Luau = {
 } as const;
 
 /**
+ * GitHub's language definition for Lumerical Script.
+ */
+export const LumericalScript = {
+  type: "programming",
+  tm_scope: "source.lumscript",
+  ace_mode: "text",
+  language_id: 214100541,
+  extensions: [".lsf"],
+} as const;
+
+/**
  * GitHub's language definition for M.
  */
 export const M = {
@@ -6013,6 +6075,19 @@ export const Mako = {
   ace_mode: "text",
   language_id: 221,
   extensions: [".mako", ".mao"],
+} as const;
+
+/**
+ * GitHub's language definition for Maple.
+ */
+export const Maple = {
+  type: "programming",
+  color: "#00476d",
+  aliases: ["mpl"],
+  tm_scope: "source.maple",
+  ace_mode: "text",
+  language_id: 605847501,
+  extensions: [".maple", ".mpl"],
 } as const;
 
 /**
@@ -6406,7 +6481,7 @@ export const MoonBit = {
   ace_mode: "text",
   language_id: 181453007,
   extensions: [".mbt"],
-  filenames: ["moon.mod", "moon.pkg"],
+  filenames: ["moon.mod", "moon.pkg", "pkg.generated.mbti"],
 } as const;
 
 /**
@@ -6691,7 +6766,7 @@ export const NewLisp = {
  */
 export const Nextflow = {
   type: "programming",
-  color: "#3ac486",
+  color: "#0DC09D",
   tm_scope: "source.nextflow",
   ace_mode: "groovy",
   language_id: 506780613,
@@ -7363,6 +7438,20 @@ export const PHP = {
   extensions: [".php", ".aw", ".ctp", ".fcgi", ".inc", ".php3", ".php4", ".php5", ".phps", ".phpt"],
   interpreters: ["php"],
   filenames: [".php", ".php_cs", ".php_cs.dist", "Phakefile"],
+} as const;
+
+/**
+ * GitHub's language definition for PL/I.
+ */
+export const PLI = {
+  type: "programming",
+  color: "#0f62fe",
+  aliases: ["pl1", "pli"],
+  tm_scope: "source.pli",
+  ace_mode: "text",
+  language_id: 78087571,
+  extensions: [".pli", ".pl1"],
+  fs_name: "PLI",
 } as const;
 
 /**
@@ -9259,7 +9348,7 @@ export const Scala = {
   codemirror_mode: "clike",
   codemirror_mime_type: "text/x-scala",
   language_id: 341,
-  extensions: [".scala", ".kojo", ".sbt", ".sc"],
+  extensions: [".scala", ".kojo", ".mill", ".sbt", ".sc"],
   interpreters: ["scala"],
 } as const;
 
@@ -9470,6 +9559,18 @@ export const Sieve = {
 } as const;
 
 /**
+ * GitHub's language definition for Silverstripe Templates.
+ */
+export const SilverstripeTemplates = {
+  type: "markup",
+  color: "#005AE1",
+  tm_scope: "text.html.ss",
+  ace_mode: "text",
+  language_id: 332108002,
+  extensions: [".ss"],
+} as const;
+
+/**
  * GitHub's language definition for Simple File Verification.
  */
 export const SimpleFileVerification = {
@@ -9495,6 +9596,30 @@ export const Singularity = {
   ace_mode: "text",
   language_id: 987024632,
   filenames: ["Singularity"],
+} as const;
+
+/**
+ * GitHub's language definition for Skip.
+ */
+export const Skip = {
+  type: "programming",
+  color: "#dea584",
+  tm_scope: "source.skip",
+  ace_mode: "text",
+  language_id: 574768600,
+  extensions: [".sk"],
+} as const;
+
+/**
+ * GitHub's language definition for Skript.
+ */
+export const Skript = {
+  type: "programming",
+  color: "#FF9800",
+  tm_scope: "source.skript",
+  ace_mode: "text",
+  language_id: 754733364,
+  extensions: [".sk"],
 } as const;
 
 /**
@@ -9755,7 +9880,7 @@ export const Starlark = {
   codemirror_mode: "python",
   codemirror_mime_type: "text/x-python",
   language_id: 960266174,
-  extensions: [".bzl", ".star"],
+  extensions: [".bzl", ".MODULE.bazel", ".star"],
   filenames: [
     "BUCK",
     "BUILD",
@@ -10551,7 +10676,7 @@ export const Unity3DAsset = {
   codemirror_mode: "yaml",
   codemirror_mime_type: "text/x-yaml",
   language_id: 380,
-  extensions: [".anim", ".asset", ".mask", ".mat", ".meta", ".prefab", ".unity"],
+  extensions: [".anim", ".asset", ".mask", ".mat", ".meta", ".prefab", ".unity", ".wlt"],
 } as const;
 
 /**
@@ -10769,6 +10894,18 @@ export const Verse = {
 } as const;
 
 /**
+ * GitHub's language definition for Veryl.
+ */
+export const Veryl = {
+  type: "programming",
+  color: "#27a357",
+  tm_scope: "source.veryl",
+  ace_mode: "text",
+  language_id: 735748450,
+  extensions: [".veryl"],
+} as const;
+
+/**
  * GitHub's language definition for Vespa Schema Definition.
  */
 export const VespaSchemaDefinition = {
@@ -10819,6 +10956,19 @@ export const Vimscript = {
   language_id: 388,
   extensions: [".vim", ".vba", ".vimrc", ".vmb"],
   filenames: [".exrc", ".gvimrc", ".nvimrc", ".vimrc", "_vimrc", "gvimrc", "nvimrc", "vimrc"],
+} as const;
+
+/**
+ * GitHub's language definition for Vim9 Script.
+ */
+export const Vim9Script = {
+  type: "programming",
+  color: "#007030",
+  aliases: ["vim9", "vim9script"],
+  tm_scope: "source.vim9",
+  ace_mode: "text",
+  language_id: 534204182,
+  extensions: [".vim", ".vim9"],
 } as const;
 
 /**
@@ -11343,6 +11493,7 @@ export const XML = {
     ".vxml",
     ".wixproj",
     ".workflow",
+    ".wsb",
     ".wsdl",
     ".wsf",
     ".wxi",
@@ -11795,6 +11946,18 @@ export const edn = {
 } as const;
 
 /**
+ * GitHub's language definition for env-spec.
+ */
+export const env_spec = {
+  type: "data",
+  color: "#f59956",
+  tm_scope: "source.env-spec",
+  ace_mode: "text",
+  language_id: 124121082,
+  filenames: [".env.schema"],
+} as const;
+
+/**
  * GitHub's language definition for fish.
  */
 export const fish = {
@@ -11858,6 +12021,19 @@ export const kvlang = {
   ace_mode: "text",
   language_id: 970675279,
   extensions: [".kv"],
+} as const;
+
+/**
+ * GitHub's language definition for lsFusion.
+ */
+export const lsFusion = {
+  type: "programming",
+  color: "#2DC1F7",
+  aliases: ["lsf"],
+  tm_scope: "source.lsf",
+  ace_mode: "text",
+  language_id: 738602892,
+  extensions: [".lsf"],
 } as const;
 
 /**
