@@ -68,7 +68,7 @@ async function run() {
     let normalizedKey = key
       .replace(/\s/g, "")
       .replace(/-/g, "_")
-      .replace(/\./g, "")
+      .replace(/[./]/g, "")
       .replace(/\+/g, "p")
       .replace(/#/g, "sharp")
       .replace(/'/g, "")
